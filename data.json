@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T21:25:53.205516-03:00",
-  "updated_at": "2026-12-04T21:25:53.205516-03:00",
+  "generated_at": "2026-12-05T05:40:14.522620-03:00",
+  "updated_at": "2026-12-05T05:40:14.522620-03:00",
   "clients": {},
   "tasks": {},
   "tasks_by_team": {},
@@ -7217,12 +7217,6 @@
       "date": "2026-11-27",
       "title": "Black Friday",
       "type": "promo"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Review Estratégico",
-      "time": "14:00",
-      "type": "recorrente"
     },
     {
       "date": "2026-12-08",
