@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T22:33:33.780724-03:00",
-  "updated_at": "2026-12-08T22:33:33.780724-03:00",
+  "generated_at": "2026-12-09T11:00:06.563254-03:00",
+  "updated_at": "2026-12-09T11:00:06.563254-03:00",
   "clients": {},
   "tasks": {},
   "tasks_by_team": {},
@@ -7217,12 +7217,6 @@
       "date": "2026-11-27",
       "title": "Black Friday",
       "type": "promo"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Reunião Semanal de AMs",
-      "time": "10:00",
-      "type": "recorrente"
     },
     {
       "date": "2026-12-11",
