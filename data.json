@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T16:09:50.382783-03:00",
-  "updated_at": "2026-12-12T16:09:50.382783-03:00",
+  "generated_at": "2026-12-13T05:19:53.109207-03:00",
+  "updated_at": "2026-12-13T05:19:53.109207-03:00",
   "clients": {},
   "tasks": {},
   "tasks_by_team": {},
@@ -7371,6 +7371,12 @@
       "date": "2027-03-09",
       "title": "Reunião Semanal de AMs",
       "time": "10:00",
+      "type": "recorrente"
+    },
+    {
+      "date": "2027-03-12",
+      "title": "Review Estratégico",
+      "time": "14:00",
       "type": "recorrente"
     }
   ],
