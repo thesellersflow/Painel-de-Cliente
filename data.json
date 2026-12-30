@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T22:03:30.794049-03:00",
-  "updated_at": "2026-12-29T22:03:30.794049-03:00",
+  "generated_at": "2026-12-30T05:52:26.527037-03:00",
+  "updated_at": "2026-12-30T05:52:26.527037-03:00",
   "clients": {},
   "tasks": {},
   "tasks_by_team": {},
@@ -7222,12 +7222,6 @@
       "date": "2026-12-25",
       "title": "Natal",
       "type": "promo"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Reunião Semanal de AMs",
-      "time": "10:00",
-      "type": "recorrente"
     },
     {
       "date": "2027-01-01",
