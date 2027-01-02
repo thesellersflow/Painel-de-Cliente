@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T20:04:39.934367-03:00",
-  "updated_at": "2027-01-01T20:04:39.934367-03:00",
+  "generated_at": "2027-01-02T01:19:25.849989-03:00",
+  "updated_at": "2027-01-02T01:19:25.849989-03:00",
   "clients": {},
   "tasks": {},
   "tasks_by_team": {},
@@ -7222,12 +7222,6 @@
       "date": "2026-12-25",
       "title": "Natal",
       "type": "promo"
-    },
-    {
-      "date": "2027-01-01",
-      "title": "Review Estratégico",
-      "time": "14:00",
-      "type": "recorrente"
     },
     {
       "date": "2027-01-05",
